@@ -5,7 +5,7 @@ import type { CartItem, Order, OrderStatus, ShippingDetails } from "@/lib/types"
 
 // Assumption: adjust to your actual shipping policy. No free-shipping
 // threshold for now - every order is charged this flat rate.
-const SHIPPING_RATE = 79;
+const SHIPPING_RATE = 0;
 
 export interface PlaceOrderInput {
   items: CartItem[];

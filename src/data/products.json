@@ -1,0 +1,202 @@
+[
+  {
+    "id": "drop01-02",
+    "slug": "after-dark",
+    "name": "After Dark",
+    "category": "Tees",
+    "collection": "Comic",
+    "price": 399,
+    "shortDescription": "A darker, aggressive comic-inspired graphic designed around the energy of the night.",
+    "description": "A darker, aggressive comic-inspired graphic designed around the energy of the night. Strong contrast, dramatic artwork, and bold graphic elements give this piece a raw streetwear character. Built for a statement look while keeping the overall silhouette clean and wearable.",
+    "material": "100% combed cotton, 220gsm. Screen-printed graphic.",
+    "washInstructions": "Machine wash cold, inside out. Do not bleach. Tumble dry low. Do not iron directly on print.",
+    "shippingInfo": "Ships within 2-3 business days. Estimated delivery 4-6 business days.",
+    "images": [
+      "/images/products/drop-01/after-dark.svg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "badge": "NEW",
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "drop01-03",
+    "slug": "city-swing",
+    "name": "City Swing",
+    "category": "Tees",
+    "collection": "Comic",
+    "price": 499,
+    "shortDescription": "An illustrated comic-inspired piece capturing movement, energy, and the feeling of a city in motion.",
+    "description": "An illustrated comic-inspired piece capturing movement, energy, and the feeling of a city in motion. The detailed graphic creates a strong visual impact from the back while maintaining a clean and wearable front. A statement design for people who prefer artwork with more depth and storytelling.",
+    "material": "100% combed cotton, 220gsm. Screen-printed graphic.",
+    "washInstructions": "Machine wash cold, inside out. Do not bleach. Tumble dry low. Do not iron directly on print.",
+    "shippingInfo": "Ships within 2-3 business days. Estimated delivery 4-6 business days.",
+    "images": [
+      "/images/products/drop-01/city-swing.svg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "badge": "BESTSELLER",
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "drop01-04",
+    "slug": "the-observer",
+    "name": "The Observer",
+    "category": "Tees",
+    "collection": "Comic",
+    "price": 499,
+    "shortDescription": "A graphic built around observation, perspective, and the feeling of always being watched.",
+    "description": "A graphic built around observation, perspective, and the feeling of always being watched. The camera-inspired artwork gives the design a cinematic and mysterious character, while the comic treatment keeps it connected to the identity of Drop 01. Minimal from a distance, detailed up close.",
+    "material": "100% combed cotton, 220gsm. Screen-printed graphic.",
+    "washInstructions": "Machine wash cold, inside out. Do not bleach. Tumble dry low. Do not iron directly on print.",
+    "shippingInfo": "Ships within 2-3 business days. Estimated delivery 4-6 business days.",
+    "images": [
+      "/images/products/drop-01/the-observer.svg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "badge": "BESTSELLER",
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "drop01-01",
+    "slug": "you-are-the-obsession",
+    "name": "You Are The Obsession",
+    "category": "Tees",
+    "collection": "Comic",
+    "price": 399,
+    "shortDescription": "A bold statement piece built around obsession, attraction, and visual tension.",
+    "description": "A bold statement piece built around obsession, attraction, and visual tension. The graphic combines expressive eyes, sharp comic-inspired linework, and strong typography to create a design that feels intense without being overly complicated. Designed as a statement streetwear piece with a clean but attention-grabbing visual identity.",
+    "material": "100% combed cotton, 220gsm. Screen-printed graphic.",
+    "washInstructions": "Machine wash cold, inside out. Do not bleach. Tumble dry low. Do not iron directly on print.",
+    "shippingInfo": "Ships within 2-3 business days. Estimated delivery 4-6 business days.",
+    "images": [
+      "/images/products/drop-01/you-are-the-obsession.svg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "badge": "NEW",
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "chapter-two-04",
+    "slug": "unrivaled",
+    "name": "Unrivaled",
+    "category": "Tees",
+    "collection": "Cars",
+    "price": 499,
+    "shortDescription": "Inspired by engineering, performance, and timeless automotive design.",
+    "description": "Inspired by engineering, performance, and timeless automotive design. Detailed mechanical artwork, bold typography, and a distinctive illustrated racing aesthetic create a piece that feels technical, expressive, and built for true car enthusiasts.",
+    "material": "100% combed cotton, 220gsm. Screen-printed graphic.",
+    "washInstructions": "Machine wash cold, inside out. Do not bleach. Tumble dry low. Do not iron directly on print.",
+    "shippingInfo": "Ships within 2-3 business days. Estimated delivery 4-6 business days.",
+    "images": [
+      "/images/products/chapter-two/unrivaled.svg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "badge": "BESTSELLER",
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "chapter-two-02",
+    "slug": "race-spec",
+    "name": "Race Spec",
+    "category": "Tees",
+    "collection": "Cars",
+    "price": 499,
+    "shortDescription": "Built around the intensity of the racing grid.",
+    "description": "Built around the intensity of the racing grid. A clean racing detail on the front pairs with a bold rear graphic inspired by high-performance competition machines, bringing together speed, color, and track-day energy.",
+    "material": "100% combed cotton, 220gsm. Screen-printed graphic.",
+    "washInstructions": "Machine wash cold, inside out. Do not bleach. Tumble dry low. Do not iron directly on print.",
+    "shippingInfo": "Ships within 2-3 business days. Estimated delivery 4-6 business days.",
+    "images": [
+      "/images/products/chapter-two/race-spec.svg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "badge": "NEW",
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "chapter-two-03",
+    "slug": "full-throttle",
+    "name": "Full Throttle",
+    "category": "Tees",
+    "collection": "Cars",
+    "price": 499,
+    "shortDescription": "A playful expression of speed and racing culture.",
+    "description": "A playful expression of speed and racing culture. The illustrated performance-car graphic combines bold colors, racing details, and nostalgic automotive artwork for a statement piece with a strong streetwear attitude.",
+    "material": "100% combed cotton, 220gsm. Screen-printed graphic.",
+    "washInstructions": "Machine wash cold, inside out. Do not bleach. Tumble dry low. Do not iron directly on print.",
+    "shippingInfo": "Ships within 2-3 business days. Estimated delivery 4-6 business days.",
+    "images": [
+      "/images/products/chapter-two/full-throttle.svg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "badge": "BESTSELLER",
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "chapter-two-01",
+    "slug": "motorsport",
+    "name": "Motorsport",
+    "category": "Tees",
+    "collection": "Cars",
+    "price": 499,
+    "shortDescription": "A tribute to the raw energy of motorsport.",
+    "description": "A tribute to the raw energy of motorsport. Bold racing graphics, a performance-built car, and layered typography come together in a vintage race-poster aesthetic. Designed to feel fast, aggressive, and unapologetically automotive.",
+    "material": "100% combed cotton, 220gsm. Screen-printed graphic.",
+    "washInstructions": "Machine wash cold, inside out. Do not bleach. Tumble dry low. Do not iron directly on print.",
+    "shippingInfo": "Ships within 2-3 business days. Estimated delivery 4-6 business days.",
+    "images": [
+      "/images/products/chapter-two/motorsport.svg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "badge": "NEW",
+    "inStock": true,
+    "featured": true
+  }
+]

@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-ink text-paper font-body overflow-x-hidden;
+  }
+}
+
+@layer utilities {
+  .halftone {
+    background-image: radial-gradient(circle, rgba(243, 240, 232, 0.9) 1px, transparent 1.4px);
+    background-size: 7px 7px;
+  }
+  .halftone-red {
+    background-image: radial-gradient(circle, #e31e24 1.3px, transparent 1.6px);
+    background-size: 8px 8px;
+  }
+  .card-panel {
+    border: 3px solid #0a0a0c;
+    box-shadow: 6px 6px 0px #0a0a0c;
+    transition: transform 0.35s cubic-bezier(0.19, 1, 0.22, 1), box-shadow 0.35s cubic-bezier(0.19, 1, 0.22, 1);
+  }
+  .card-panel:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 10px 10px 0px #e31e24;
+  }
+}
+
+/* Reduced motion: respect user preference across the whole app */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
